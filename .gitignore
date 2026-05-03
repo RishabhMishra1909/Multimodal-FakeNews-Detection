@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Data
+*.tsv
+subset_images/
+
+# Models
+*.pth
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Env
+.env
+venv/
